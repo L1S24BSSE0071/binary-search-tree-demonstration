@@ -1,34 +1,68 @@
-# Binary Search Tree (BST) CLI Manager
+# Binary Search Tree Demonstration
 
-A comprehensive, menu-driven Java application demonstrating the implementation and operations of a Binary Search Tree (BST). This project serves as a practical example of recursive algorithms and data structure management in Java.
+[![CI](https://github.com/L1S24BSSE0071/binary-search-tree-demonstration/actions/workflows/ci.yml/badge.svg)](https://github.com/L1S24BSSE0071/binary-search-tree-demonstration/actions/workflows/ci.yml)
+![Java 8+](https://img.shields.io/badge/java-8%2B-orange)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
-## 📋 Features
+A menu-driven Java command-line application demonstrating the implementation and operations of a Binary Search Tree (BST). A practical example of recursive algorithms and data structure management in Java.
 
-This application provides a command-line interface (CLI) to perform the following operations:
+## Features
 
-* **Dynamic Insertion:** Add nodes to the tree (duplicates are handled based on logic).
-* **Search Capability:** Recursively search for specific values within the tree.
-* **Tree Traversals:** View the tree data in three distinct orders:
-    * **Inorder:** (Left, Root, Right) - Returns values in sorted ascending order.
-    * **Preorder:** (Root, Left, Right).
-    * **Postorder:** (Left, Right, Root).
-* **Node Deletion:** handles leaf nodes, nodes with one child, and nodes with two children (using the inorder successor/min-value strategy).
-* **Min/Max Analysis:** Instantly find the smallest and largest values currently in the tree.
+- **Insert** — add nodes to the tree dynamically.
+- **Search** — recursively search for specific values within the tree.
+- **Traversals** — display the tree in three orders:
+  - **Inorder** (Left, Root, Right) — values in sorted ascending order.
+  - **Preorder** (Root, Left, Right).
+  - **Postorder** (Left, Right, Root).
+- **Delete** — handles leaf nodes, nodes with one child, and nodes with two children (using the inorder successor / minimum-value strategy).
+- **Min/Max** — instantly find the smallest and largest values currently in the tree.
 
-## 🛠️ Technical Implementation
+## Menu
 
-The project consists of three main classes:
-1.  **`Node`**: Defines the structure of a tree node (Data, Left Child, Right Child).
-2.  **`BinarySearchTreeManager`**: Contains the core logic for recursive insertions, deletions, and traversals.
-3.  **`BinarySearchTree`**: The main driver class containing the `Scanner` input loop and menu logic.
+```
+1. Insert Data
+2. Search Data
+3. Display Tree
+4. Delete Data
+5. Min and Max Values
+6. Exit
+```
 
-## 🚀 How to Run
+Choosing **Display Tree** asks for the traversal order (Preorder, Postorder, or Inorder).
+
+## Project structure
+
+The whole program lives in a single source file with three classes:
+
+```
+src/
+└── BinarySearchTree.java
+    ├── Node                     # Tree node: data, left child, right child
+    ├── BinarySearchTreeManager  # Core logic: recursive insert, delete, traversals
+    └── BinarySearchTree         # Main driver: Scanner input loop and menu
+```
+
+## How to run
 
 ### Prerequisites
-* Java Development Kit (JDK) installed (Java 8 or higher recommended).
 
-### Compilation
-Open your terminal or command prompt, navigate to the directory containing the file, and run:
+- Java Development Kit (JDK) 8 or higher.
+
+### Compile and run
 
 ```bash
-javac BinarySearchTree.java
+git clone https://github.com/L1S24BSSE0071/binary-search-tree-demonstration.git
+cd binary-search-tree-demonstration
+javac -d out src/*.java
+java -cp out BinarySearchTree
+```
+
+On Windows, the same commands work in PowerShell or Command Prompt.
+
+## About
+
+A data structures coursework project demonstrating recursive tree algorithms — insertion, search, deletion, and depth-first traversals — in a small, readable codebase.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
